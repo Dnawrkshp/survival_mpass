@@ -374,8 +374,8 @@ void blessingsDrawHud(void)
 
 				// draw on ps2 and dzo
 				gfxSetupGifPaging(0);
-				gfxHelperDrawSprite(x, y, off + 2, 2, 32, 32, itemTexWH, itemTexWH, itemTexId, 0x40000000, TEXT_ALIGN_TOPLEFT, COMMON_DZO_DRAW_NORMAL);
-				gfxHelperDrawSprite(x, y, off + 0, 0, 32, 32, itemTexWH, itemTexWH, itemTexId, itemColor, TEXT_ALIGN_TOPLEFT, COMMON_DZO_DRAW_NORMAL);
+				gfxHelperDrawSprite(x, y, off + 2, 2, 32, 32, itemTexWH, itemTexWH, itemTexId, 0x40000000, TEXT_ALIGN_TOPLEFT, 0);
+				gfxHelperDrawSprite(x, y, off + 0, 0, 32, 32, itemTexWH, itemTexWH, itemTexId, itemColor, TEXT_ALIGN_TOPLEFT, 0);
 				gfxDoGifPaging();
 			}
 		}
