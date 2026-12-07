@@ -55747,21 +55747,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7581ed5df5210f499e7b3548ce5b8ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CheckpointEnabled: 1
-  GateEnabled: 1
-  MessagerEnabled: 1
-  MoverEnabled: 1
-  PlatformEnabled: 1
-  ControllerEnabled: 1
-  LaserbeamEnabled: 1
-  LaserEnabled: 1
-  PvarPokeEnabled: 1
-  HackerorbEnabled: 1
-  RadarBlipEnabled: 1
-  HealthProxyEnabled: 1
-  LaunchStreamEnabled: 1
-  HoldableProxyEnabled: 1
-  SoulCollectorEnabled: 1
 --- !u!1 &1442967764
 GameObject:
   m_ObjectHideFlags: 0
@@ -60546,7 +60531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 50
+  MapVersion: 51
   MapName: Mountain Pass
   MapAuthor: Dnawrkshp
   MapDescription: "\\green\\[EASY]\\normal\\\nIn the frozen outskirts of Shaar, echoes
@@ -67129,6 +67114,7 @@ MonoBehaviour:
   - {fileID: 545603828}
   - {fileID: 1935305872}
   - {fileID: 936661688}
+  EmbeddedMobyModelOverrides: []
   TieBrightness: 1
   ShrubBrightness: 1
   TfragBrightness: 1
